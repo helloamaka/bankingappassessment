@@ -1,0 +1,11 @@
+server:
+  port: 9011
+
+spring:
+  application:
+    name: bankingapp
+
+banking:
+  app:
+    jwtSecret: ============================bankingwebapp============================
+    jwtExpirationMs: 3460000
